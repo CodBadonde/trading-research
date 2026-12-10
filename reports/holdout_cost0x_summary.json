@@ -1,0 +1,32 @@
+{
+  "period": "2021-12-10 to 2026-12-09",
+  "strategy": {
+    "final": 10106.0,
+    "cagr_pct": 0.21,
+    "max_drawdown_pct": -33.7,
+    "sharpe": 0.09
+  },
+  "spy_buy_and_hold_gbp": {
+    "final": 16698.0,
+    "cagr_pct": 10.89,
+    "max_drawdown_pct": -21.8,
+    "sharpe": 0.63
+  },
+  "trades": {
+    "count": 1743,
+    "win_rate_pct": 61.1,
+    "avg_win_pct": 2.12,
+    "avg_loss_pct": -3.23,
+    "avg_trade_pct": 0.038,
+    "expectancy_R": 0.007,
+    "t_stat_R": 0.48,
+    "exits": {
+      "profit": 1402,
+      "stop": 329,
+      "time": 12
+    },
+    "avg_days": 3.3,
+    "time_in_market_pct": 78.4,
+    "avg_positions": 4.55
+  }
+}

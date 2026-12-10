@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "agreed": "2026-12-10",
+  "status": "frozen - do not edit; create v1.1 for any change",
+  "universe": {
+    "index": "S&P 500 (point-in-time membership)",
+    "min_price_usd": 5.0,
+    "min_avg_dollar_volume_usd": 20000000,
+    "avg_volume_days": 50
+  },
+  "market_filter": {"index_symbol": "^GSPC", "sma_days": 200, "rule": "index close > SMA"},
+  "trend_filter": {"sma_days": 200, "rule": "stock close > SMA"},
+  "entry_trigger": {"rsi_days": 2, "rsi_below": 10},
+  "event_filter": {"earnings_within_trading_days": 5, "note": "applied by Claude in forward testing; not available in the free-data backtest"},
+  "entry": "next open after signal (after approval in forward testing)",
+  "stop": {"atr_days": 14, "atr_multiple": 2.0, "gap_rule": "if open is below stop, fill at open"},
+  "profit_exit": {"sma_days": 5, "rule": "first close above SMA, sell next open"},
+  "time_exit": {"max_trading_days": 10, "rule": "sell at the open after 10 trading days held"},
+  "sizing": {"risk_per_trade_pct": 1.0, "max_position_pct": 20.0, "max_total_risk_pct": 6.0, "max_positions": 8, "max_per_sector": 2, "fractional_shares": true},
+  "tie_break": "lowest RSI first",
+  "same_day_ambiguity": "stop assumed hit first",
+  "account": {"currency": "GBP", "starting_capital": 10000},
+  "costs": {
+    "fx_fee_pct_each_conversion": 0.15,
+    "half_spread_pct_each_side": 0.03,
+    "slippage_pct_each_side": 0.05,
+    "sec_fee_pct_on_sells": 0.00206,
+    "source": "https://helpcentre.trading212.com/hc/en-us/articles/11471996799517-What-are-the-fees-in-the-Invest-and-ISAs (fees); spread and slippage are assumptions"
+  }
+}

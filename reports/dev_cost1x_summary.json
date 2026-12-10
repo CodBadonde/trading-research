@@ -1,0 +1,32 @@
+{
+  "period": "2010-01-04 to 2021-12-09",
+  "strategy": {
+    "final": 1234.0,
+    "cagr_pct": -16.09,
+    "max_drawdown_pct": -88.8,
+    "sharpe": -1.11
+  },
+  "spy_buy_and_hold_gbp": {
+    "final": 62968.0,
+    "cagr_pct": 16.69,
+    "max_drawdown_pct": -26.0,
+    "sharpe": 0.92
+  },
+  "trades": {
+    "count": 4602,
+    "win_rate_pct": 52.4,
+    "avg_win_pct": 1.74,
+    "avg_loss_pct": -2.48,
+    "avg_trade_pct": -0.268,
+    "expectancy_R": -0.062,
+    "t_stat_R": -7.34,
+    "exits": {
+      "profit": 3761,
+      "stop": 824,
+      "time": 17
+    },
+    "avg_days": 3.1,
+    "time_in_market_pct": 85.9,
+    "avg_positions": 4.76
+  }
+}
