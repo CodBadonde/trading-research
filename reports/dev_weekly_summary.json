@@ -1,0 +1,347 @@
+{
+  "dev_W1_cost0x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 64945.0,
+      "cagr_pct": 17.02,
+      "max_drawdown_pct": -27.9,
+      "sharpe": 0.8
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 383,
+      "per_year": 32.2,
+      "win_rate_pct": 53.0,
+      "avg_trade_pct": 5.69,
+      "avg_weeks": 14.1,
+      "avg_positions": 9.49
+    }
+  },
+  "dev_W1_cost1x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 54895.0,
+      "cagr_pct": 15.38,
+      "max_drawdown_pct": -28.7,
+      "sharpe": 0.74
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 383,
+      "per_year": 32.2,
+      "win_rate_pct": 51.2,
+      "avg_trade_pct": 5.2,
+      "avg_weeks": 14.1,
+      "avg_positions": 9.49
+    }
+  },
+  "dev_W1_cost2x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 46525.0,
+      "cagr_pct": 13.79,
+      "max_drawdown_pct": -30.4,
+      "sharpe": 0.68
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 383,
+      "per_year": 32.2,
+      "win_rate_pct": 49.3,
+      "avg_trade_pct": 4.72,
+      "avg_weeks": 14.1,
+      "avg_positions": 9.49
+    }
+  },
+  "dev_W2_cost0x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 53479.0,
+      "cagr_pct": 15.13,
+      "max_drawdown_pct": -33.6,
+      "sharpe": 0.73
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 254,
+      "per_year": 21.3,
+      "win_rate_pct": 47.6,
+      "avg_trade_pct": 6.55,
+      "avg_weeks": 22.4,
+      "avg_positions": 9.98
+    }
+  },
+  "dev_W2_cost1x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 47885.0,
+      "cagr_pct": 14.07,
+      "max_drawdown_pct": -34.4,
+      "sharpe": 0.69
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 254,
+      "per_year": 21.3,
+      "win_rate_pct": 47.2,
+      "avg_trade_pct": 6.06,
+      "avg_weeks": 22.4,
+      "avg_positions": 9.98
+    }
+  },
+  "dev_W2_cost2x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 42898.0,
+      "cagr_pct": 13.02,
+      "max_drawdown_pct": -35.2,
+      "sharpe": 0.65
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 254,
+      "per_year": 21.3,
+      "win_rate_pct": 46.1,
+      "avg_trade_pct": 5.57,
+      "avg_weeks": 22.4,
+      "avg_positions": 9.98
+    }
+  },
+  "dev_W3_cost0x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 44543.0,
+      "cagr_pct": 13.37,
+      "max_drawdown_pct": -28.8,
+      "sharpe": 0.72
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 299,
+      "per_year": 25.1,
+      "win_rate_pct": 50.8,
+      "avg_trade_pct": 5.7,
+      "avg_weeks": 19.0,
+      "avg_positions": 9.87
+    }
+  },
+  "dev_W3_cost1x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 38998.0,
+      "cagr_pct": 12.11,
+      "max_drawdown_pct": -29.6,
+      "sharpe": 0.66
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 299,
+      "per_year": 25.1,
+      "win_rate_pct": 48.2,
+      "avg_trade_pct": 5.22,
+      "avg_weeks": 19.0,
+      "avg_positions": 9.87
+    }
+  },
+  "dev_W3_cost2x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 34144.0,
+      "cagr_pct": 10.87,
+      "max_drawdown_pct": -30.4,
+      "sharpe": 0.61
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 299,
+      "per_year": 25.1,
+      "win_rate_pct": 46.8,
+      "avg_trade_pct": 4.73,
+      "avg_weeks": 19.0,
+      "avg_positions": 9.87
+    }
+  },
+  "dev_W4_cost0x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 85030.0,
+      "cagr_pct": 19.7,
+      "max_drawdown_pct": -24.3,
+      "sharpe": 0.98
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 6200,
+      "per_year": 520.9,
+      "win_rate_pct": 54.7,
+      "avg_trade_pct": 0.4,
+      "avg_weeks": 0.0,
+      "avg_positions": 9.98
+    }
+  },
+  "dev_W4_cost1x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 4821.0,
+      "cagr_pct": -5.95,
+      "max_drawdown_pct": -60.9,
+      "sharpe": -0.2
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 6200,
+      "per_year": 520.9,
+      "win_rate_pct": 49.1,
+      "avg_trade_pct": -0.07,
+      "avg_weeks": 0.0,
+      "avg_positions": 9.98
+    }
+  },
+  "dev_W4_cost2x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 273.0,
+      "cagr_pct": -26.12,
+      "max_drawdown_pct": -97.3,
+      "sharpe": -1.37
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 6200,
+      "per_year": 520.9,
+      "win_rate_pct": 43.5,
+      "avg_trade_pct": -0.53,
+      "avg_weeks": 0.0,
+      "avg_positions": 9.98
+    }
+  },
+  "dev_W5_cost0x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 28134.0,
+      "cagr_pct": 9.08,
+      "max_drawdown_pct": -19.9,
+      "sharpe": 0.72
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 22,
+      "per_year": 1.8,
+      "win_rate_pct": 50.0,
+      "avg_trade_pct": 3.89,
+      "avg_weeks": 19.4,
+      "avg_positions": 0.84
+    }
+  },
+  "dev_W5_cost1x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 27139.0,
+      "cagr_pct": 8.75,
+      "max_drawdown_pct": -20.5,
+      "sharpe": 0.7
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 22,
+      "per_year": 1.8,
+      "win_rate_pct": 50.0,
+      "avg_trade_pct": 3.72,
+      "avg_weeks": 19.4,
+      "avg_positions": 0.84
+    }
+  },
+  "dev_W5_cost2x": {
+    "period": "2010-01-08 to 2021-12-03",
+    "strategy": {
+      "final": 26179.0,
+      "cagr_pct": 8.42,
+      "max_drawdown_pct": -21.0,
+      "sharpe": 0.68
+    },
+    "spy_buy_and_hold_gbp": {
+      "final": 59905.0,
+      "cagr_pct": 16.23,
+      "max_drawdown_pct": -22.6,
+      "sharpe": 1.01
+    },
+    "trades": {
+      "count": 22,
+      "per_year": 1.8,
+      "win_rate_pct": 50.0,
+      "avg_trade_pct": 3.56,
+      "avg_weeks": 19.4,
+      "avg_positions": 0.84
+    }
+  }
+}
